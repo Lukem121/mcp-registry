@@ -1,0 +1,26 @@
+name: socialfetch
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: automation
+  tags:
+    - social-media
+    - web-scraping
+    - data-extraction
+    - marketing
+    - remote
+about:
+  title: Social Fetch
+  description: Real-time social media scraper API and hosted MCP across 88 platforms (TikTok, Instagram, X, YouTube, LinkedIn, Reddit, and Ad Libraries) for AI agents and apps. Zero proxies or maintenance.
+  icon: https://www.socialfetch.dev/icon-512.png
+remote:
+  transport_type: streamable-http
+  url: https://api.socialfetch.dev/mcp
+  headers:
+    x-api-key: "${SOCIALFETCH_API_KEY}"
+config:
+  secrets:
+    - name: socialfetch.api_key
+      env: SOCIALFETCH_API_KEY
+      example: <YOUR_SOCIALFETCH_API_KEY>
